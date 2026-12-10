@@ -1,0 +1,6 @@
+{
+  "name": "BiteCraft",
+  "description": "Don't Just Eat. Create Your Own Bite. Full-stack restaurant ecosystem with interactive 3D Burger & Pizza Studios, community creations, and enterprise Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1144 @@
+# BITECRAFT — COMPLETE FULL-STACK RESTAURANT ECOSYSTEM
+## Enterprise-Grade Restaurant Platform | Customer Website + Admin Dashboard + Backend + Database
+
+Act as an elite multidisciplinary software engineering team consisting of:
+- Principal Software Architect
+- Senior Full-Stack Developers
+- Senior UI/UX Designers
+- Database Architect
+- Cybersecurity Engineer
+- 3D Web Developer
+- DevOps Engineer
+- QA Automation Engineer
+- Product Manager
+
+Your mission is to DESIGN, BUILD, TEST, AND DELIVER a complete, professional, scalable restaurant technology platform called **BiteCraft**.
+
+This is not a simple restaurant website, landing page, or UI prototype.
+
+Build a complete working ecosystem with:
+1. Premium customer-facing website.
+2. Complete backend and REST API.
+3. Production-ready database architecture.
+4. Powerful Admin Dashboard.
+5. Staff management and role-based permissions.
+6. Interactive 3D Burger and Pizza customization studios.
+7. Customer accounts and order management.
+8. Community platform for sharing food creations.
+9. Complete bilingual Arabic and English experience.
+10. Security, testing, deployment, and documentation.
+
+Do not stop after generating a design or a project structure. Implement real functionality and connect every major feature to the backend and database.
+
+---
+
+# 1. BRAND IDENTITY
+
+Brand name: BiteCraft
+
+Main slogan:
+"Don't Just Eat. Create Your Own Bite."
+
+Secondary slogan:
+"Your Taste. Your Creation."
+
+Brand concept:
+BiteCraft is a modern restaurant platform where customers can order delicious food or become creators by customizing their own burgers and pizzas, naming their creations, saving them, and sharing them with a community.
+
+Brand personality:
+- Premium
+- Creative
+- Modern
+- Friendly
+- Innovative
+- Playful but not childish
+- Accessible to all ages
+
+## Approved Brand Colors
+
+Use these exact brand colors consistently:
+
+- Craft Tomato: #F15A3B
+- Cheese Gold: #FFC64A
+- Cream Base: #FFF3DF
+- Deep Charcoal: #292522
+- Soft Sand: #E7D7BE
+- Fresh Herb: #64856A
+
+Typography:
+- Poppins: English headings.
+- Inter: English body.
+- Cairo: Arabic typography.
+
+Use the existing BiteCraft logo as the main brand asset. Do not redesign or replace it without permission.
+
+The overall visual direction should be Premium Playful with exceptional attention to detail, spacing, typography, photography, responsive behavior, and micro-interactions.
+
+---
+
+# 2. TECHNOLOGY STACK
+
+Use a modern, maintainable, full-stack architecture.
+
+Recommended stack:
+
+## Frontend
+- Next.js with App Router.
+- React.
+- TypeScript.
+- Tailwind CSS.
+- shadcn/ui.
+- Lucide icons.
+- Framer Motion for controlled animations.
+- React Three Fiber and Three.js for 3D customization.
+
+## Backend
+- Next.js server-side functionality or a separate Node.js API service where appropriate.
+- REST API with clear resource boundaries.
+- TypeScript.
+- Zod for input validation.
+- Secure server-side business logic.
+
+## Database
+- PostgreSQL.
+- Prisma ORM.
+- Proper relational schema.
+- Migrations.
+- Seed scripts.
+- Indexing and database constraints.
+
+## Authentication and Security
+- Secure authentication.
+- Session management.
+- Role-based access control (RBAC).
+- Password hashing.
+- Email verification.
+- Password reset.
+- Rate limiting.
+- Secure cookies.
+- CSRF protection where applicable.
+- Server-side authorization checks.
+
+## Storage
+- Cloudinary or compatible object storage for product images, avatars, and community uploads.
+- Secure upload validation.
+
+## Development and Deployment
+- Git.
+- Environment variables.
+- Docker and Docker Compose where appropriate.
+- Automated testing.
+- CI/CD configuration.
+- Production deployment documentation.
+
+Use stable compatible package versions and document them.
+
+Do not expose API secrets, database credentials, or payment secrets in frontend code.
+
+---
+
+# 3. CUSTOMER-FACING WEBSITE
+
+Build a complete responsive website with the following pages.
+
+## A. Homepage
+
+Create an outstanding homepage with:
+
+1. Premium navigation bar.
+2. Hero section with strong food photography.
+3. Main headline:
+   "Your Food. Your Rules. Your Creation."
+4. Primary actions:
+   - Explore Menu
+   - Create Your Burger
+5. Popular categories.
+6. Best-selling products.
+7. Interactive Burger Studio introduction.
+8. Interactive Pizza Studio introduction.
+9. Featured community creations.
+10. Special offers and combos.
+11. Why Choose BiteCraft section.
+12. Customer reviews.
+13. Newsletter subscription.
+14. Professional footer.
+
+Use high-quality food photography, smooth transitions, and a clear visual hierarchy.
+
+## B. Menu Page
+
+Categories:
+- Burgers
+- Pizza
+- Fries
+- Sides
+- Mozzarella Sticks
+- Extras
+- Drinks
+- Desserts
+- Combos
+
+Features:
+- Dynamic products loaded from the database.
+- Category filtering.
+- Search.
+- Price filters.
+- Sorting.
+- Product availability.
+- Best sellers.
+- New arrivals.
+- Product badges.
+- Add to cart.
+- Customize product.
+- Favorites.
+
+Never hardcode products as the permanent source of truth.
+
+## C. Product Details
+
+Each product page must contain:
+- Product gallery.
+- Product name.
+- Description.
+- Price.
+- Available sizes.
+- Ingredients.
+- Add-ons.
+- Allergens where verified.
+- Quantity selector.
+- Add to cart.
+- Related products.
+- Reviews.
+- Availability status.
+
+All product information must be managed through the Admin Dashboard.
+
+## D. Burger Studio — 3D Customization
+
+Build a highly polished interactive 3D burger builder.
+
+The customer should be able to:
+- Choose bun type.
+- Choose patty type.
+- Select cheese.
+- Add lettuce.
+- Add tomato.
+- Add onions.
+- Add pickles.
+- Select sauces.
+- Add extra ingredients.
+- Add another patty.
+- Remove ingredients.
+- Rotate the burger.
+- Zoom in and out.
+- Reset the design.
+- Randomize the creation.
+- Undo and redo changes.
+- Name the burger.
+- Save the burger.
+- Add it to the cart.
+- Publish it to the community.
+
+Requirements:
+- Use layered 3D models.
+- Update the preview when ingredients change.
+- Calculate prices dynamically.
+- Show selected ingredients.
+- Provide a responsive control panel.
+- Optimize 3D performance.
+- Provide a fallback preview for unsupported devices.
+
+The 3D customization must be functional, not just a static image.
+
+## E. Pizza Studio — 3D Customization
+
+Allow customers to customize:
+- Pizza size.
+- Crust type.
+- Sauce.
+- Cheese.
+- Toppings.
+- Extra cheese.
+- Additional ingredients.
+- Half-and-half pizza where supported.
+
+Include:
+- Interactive preview.
+- Topping visualization.
+- Dynamic price calculation.
+- Save creation.
+- Name creation.
+- Add to cart.
+- Publish to community.
+
+## F. Community Platform
+
+Build a food creation community.
+
+Features:
+- Public creation feed.
+- Trending creations.
+- New creations.
+- Featured creations.
+- Creation details.
+- User profiles.
+- Likes.
+- Comments.
+- Saves.
+- Sharing.
+- Search.
+- Follow creators.
+- Try This Creation.
+- Report inappropriate content.
+
+When a customer clicks "Try This Creation", load the original configuration into the correct customization studio.
+
+Implement moderation and reporting tools on the admin side.
+
+---
+
+# 4. COMPLETE SHOPPING CART AND CHECKOUT
+
+Create a fully functional cart system.
+
+Features:
+- Add products.
+- Remove products.
+- Update quantities.
+- Edit customized items.
+- Show selected ingredients.
+- Calculate line totals.
+- Calculate subtotal.
+- Apply discount codes.
+- Calculate delivery fees.
+- Calculate final total.
+- Persist cart for signed-in customers.
+- Support guest carts.
+- Merge guest cart after login safely.
+
+Checkout must support:
+- Customer information.
+- Phone number.
+- Delivery address.
+- Address details.
+- Order notes.
+- Delivery or pickup selection.
+- Payment method.
+- Order summary.
+- Final confirmation.
+
+Payment methods:
+- Cash on delivery.
+- Configurable online payment integration.
+
+Design the payment integration to support an appropriate Egyptian payment provider such as Paymob, subject to merchant credentials and availability.
+
+Important:
+- Never simulate a successful real payment.
+- Verify payment callbacks/webhooks on the server.
+- Never trust client-submitted prices.
+- Store order price snapshots.
+- Prevent duplicate order submissions.
+
+---
+
+# 5. CUSTOMER ACCOUNT SYSTEM
+
+Create complete customer account functionality.
+
+Pages:
+- Sign Up.
+- Login.
+- Forgot Password.
+- Reset Password.
+- Email Verification.
+- My Profile.
+- My Orders.
+- Order Details.
+- Saved Addresses.
+- Favorites.
+- Saved Creations.
+- Community Profile.
+- Account Settings.
+
+Features:
+- Secure authentication.
+- Update personal information.
+- Manage addresses.
+- Track orders.
+- Review previous orders.
+- Reorder.
+- Save favorite products.
+- Manage custom creations.
+- Manage community posts.
+
+---
+
+# 6. ADMIN DASHBOARD — COMPLETE MANAGEMENT SYSTEM
+
+This is one of the most important parts of the project.
+
+Create a completely separate and secure Admin Dashboard.
+
+Admin route:
+`/admin`
+
+The dashboard must have its own professional layout, sidebar, header, navigation, tables, filters, charts, forms, dialogs, and notification system.
+
+It must not look like the customer website.
+
+Use a premium modern dashboard design with clear information hierarchy.
+
+## A. Dashboard Overview
+
+Display real database statistics:
+- Total revenue.
+- Total orders.
+- Pending orders.
+- Completed orders.
+- Cancelled orders.
+- Total customers.
+- Active customers.
+- Total products.
+- Low-stock ingredients.
+- Best-selling products.
+- Recent orders.
+- Recent customer registrations.
+- Revenue chart.
+- Orders chart.
+- Popular categories.
+- Top-performing creations.
+
+Add date filters:
+- Today.
+- Last 7 days.
+- Last 30 days.
+- This month.
+- Custom date range.
+
+All analytics must be calculated from real database records.
+
+## B. Product Management
+
+Admin can:
+- Create products.
+- Edit products.
+- Delete or archive products.
+- Upload product images.
+- Add multiple images.
+- Set product name in Arabic and English.
+- Edit descriptions.
+- Set prices.
+- Set sale prices.
+- Assign categories.
+- Manage sizes.
+- Manage ingredients.
+- Set availability.
+- Mark best sellers.
+- Mark new arrivals.
+- Manage product badges.
+- Manage product display order.
+
+Include search, sorting, filtering, pagination, and bulk actions.
+
+## C. Category Management
+
+Admin can:
+- Create categories.
+- Edit categories.
+- Delete or archive categories.
+- Upload category images.
+- Set Arabic and English names.
+- Change display order.
+- Enable or disable categories.
+
+## D. Ingredient Management
+
+Admin can manage:
+- Ingredient name.
+- Arabic and English translation.
+- Ingredient group.
+- Additional price.
+- Availability.
+- Stock quantity.
+- Image.
+- Ingredient status.
+- Whether it is included by default.
+
+The ingredient database must power the Burger and Pizza Studios.
+
+## E. Customization Studio Management
+
+Create dedicated admin settings for both studios.
+
+Admin can:
+- Add and edit ingredient options.
+- Set additional prices.
+- Enable or disable options.
+- Set default ingredients.
+- Define compatible ingredient groups.
+- Manage ingredient images and 3D models.
+- Configure customization rules.
+- Configure minimum and maximum selections.
+- Manage available sizes and crust types.
+
+Changing ingredient prices in the dashboard must affect future customer configurations.
+
+## F. Order Management
+
+Create a complete order management interface.
+
+Admin can:
+- View all orders.
+- Search by order ID.
+- Search by customer.
+- Filter by date.
+- Filter by status.
+- View order details.
+- View ordered products.
+- View customization details.
+- View payment information.
+- Update order status.
+- Assign orders to staff or delivery personnel.
+- Add internal notes.
+- Print order invoices.
+- Export order reports.
+
+Order statuses:
+- Pending.
+- Confirmed.
+- Preparing.
+- Ready.
+- Out for Delivery.
+- Delivered.
+- Cancelled.
+- Refunded.
+
+Record status changes in an order history log.
+
+Do not allow unauthorized staff to change financial or refund information.
+
+## G. Customer Management
+
+Admin can:
+- View customers.
+- Search customers.
+- View customer profiles.
+- View order history.
+- View saved addresses where permitted.
+- View customer activity.
+- Disable accounts when justified.
+- Restore accounts.
+- Manage customer support notes.
+
+Protect customer privacy and restrict sensitive information to authorized roles.
+
+## H. Promotions and Coupons
+
+Admin can:
+- Create discount codes.
+- Set percentage discounts.
+- Set fixed discounts.
+- Set start and expiration dates.
+- Set usage limits.
+- Set minimum order value.
+- Limit codes to selected products or categories.
+- Enable and disable promotions.
+- Create combo offers.
+- Create scheduled promotions.
+
+Validate every coupon on the server.
+
+## I. Inventory Management
+
+Create an inventory module.
+
+Features:
+- Ingredient stock.
+- Product availability.
+- Stock adjustments.
+- Low-stock alerts.
+- Stock movement history.
+- Suppliers (optional module).
+- Inventory reports.
+
+When a product or ingredient becomes unavailable, reflect that state in the customer website and customization studios.
+
+Use a clear inventory policy. Do not assume recipe quantities or stock consumption without configured product recipes.
+
+## J. Community Management
+
+Admin can:
+- View community posts.
+- Search posts.
+- Feature creations.
+- Remove inappropriate posts.
+- Review reports.
+- Manage comments.
+- Suspend users for policy violations.
+- Restore content when appropriate.
+- View engagement analytics.
+
+All moderation actions must be logged.
+
+## K. Reviews Management
+
+Admin can:
+- View reviews.
+- Filter reviews.
+- Respond to reviews.
+- Hide abusive content.
+- Review reported feedback.
+
+Do not allow admins to silently fabricate customer reviews.
+
+## L. Website Content Management System
+
+Build a CMS so the admin can manage the website without editing code.
+
+Admin can manage:
+- Homepage hero title.
+- Hero subtitle.
+- Hero images.
+- Homepage sections.
+- Featured products.
+- Featured categories.
+- Promotional banners.
+- Announcement bar.
+- Footer content.
+- About page.
+- Contact information.
+- FAQ.
+- Social links.
+- Terms and policies.
+- SEO metadata.
+
+Support Arabic and English content separately.
+
+## M. Delivery Management
+
+Admin can:
+- Configure delivery zones.
+- Configure delivery fees.
+- Set minimum order amounts.
+- Set estimated delivery times.
+- Enable or disable delivery zones.
+- Configure pickup availability.
+
+Do not promise live GPS tracking unless a real tracking integration exists.
+
+## N. Staff and Role Management
+
+Create a secure staff management system.
+
+Roles:
+1. Super Admin.
+2. Admin.
+3. Manager.
+4. Order Manager.
+5. Kitchen Staff.
+6. Inventory Manager.
+7. Marketing Manager.
+8. Customer Support.
+
+Implement granular permissions.
+
+Example:
+- Order Manager: manage orders, but cannot change system security settings.
+- Kitchen Staff: view assigned orders and update preparation status.
+- Inventory Manager: manage stock and ingredients.
+- Marketing Manager: manage promotions and homepage campaigns.
+- Customer Support: view permitted customer and order information.
+- Super Admin: manage all modules and permissions.
+
+Admin must be able to:
+- Invite staff.
+- Assign roles.
+- Change permissions.
+- Disable staff accounts.
+- View staff activity.
+- Review audit logs.
+
+Never rely on hiding dashboard buttons as authorization. Enforce permissions on the server for every protected API operation.
+
+## O. Settings and Configuration
+
+Create a central settings module for:
+- Restaurant name.
+- Logo.
+- Contact details.
+- Address.
+- Business hours.
+- Currency.
+- Tax configuration.
+- Delivery configuration.
+- Payment settings.
+- Email settings.
+- Notification settings.
+- Language settings.
+- Social media links.
+- SEO defaults.
+
+Sensitive configuration must be stored securely on the server.
+
+## P. Reports and Analytics
+
+Create reports for:
+- Sales.
+- Revenue.
+- Orders.
+- Products.
+- Categories.
+- Customers.
+- Inventory.
+- Promotions.
+- Community engagement.
+
+Allow CSV export with permission checks.
+
+Use accurate date ranges and explain whether figures include cancelled, refunded, or pending orders.
+
+---
+
+# 7. DATABASE ARCHITECTURE
+
+Design a normalized PostgreSQL database with Prisma.
+
+Include appropriate tables and relationships for:
+
+- Users
+- Roles
+- Permissions
+- UserRoles
+- RolePermissions
+- Addresses
+- Categories
+- Products
+- ProductImages
+- ProductSizes
+- Ingredients
+- IngredientGroups
+- ProductIngredients
+- CustomCreations
+- CustomCreationIngredients
+- CommunityPosts
+- Likes
+- Comments
+- Follows
+- Reports
+- Reviews
+- Carts
+- CartItems
+- Orders
+- OrderItems
+- OrderStatusHistory
+- Payments
+- Coupons
+- CouponUsage
+- Promotions
+- InventoryItems
+- InventoryMovements
+- DeliveryZones
+- StaffAssignments
+- Notifications
+- AuditLogs
+- SiteSettings
+- CMSPages
+- CMSSections
+
+Requirements:
+- Correct primary and foreign keys.
+- Appropriate indexes.
+- Unique constraints.
+- Cascading behavior where appropriate.
+- Timestamps.
+- Soft deletion where appropriate.
+- Transaction-safe order creation.
+- Price snapshots.
+- Proper Arabic and English content fields or a well-designed translation model.
+
+Generate:
+- Prisma schema.
+- Database migrations.
+- Seed scripts.
+- ER diagram.
+- Database documentation.
+
+Use database transactions for operations that must succeed or fail together.
+
+---
+
+# 8. BACKEND API
+
+Build a well-structured API.
+
+Suggested route groups:
+
+`/api/auth`
+`/api/users`
+`/api/products`
+`/api/categories`
+`/api/ingredients`
+`/api/custom-creations`
+`/api/community`
+`/api/cart`
+`/api/orders`
+`/api/payments`
+`/api/coupons`
+`/api/reviews`
+`/api/delivery`
+`/api/admin/dashboard`
+`/api/admin/products`
+`/api/admin/orders`
+`/api/admin/customers`
+`/api/admin/inventory`
+`/api/admin/community`
+`/api/admin/staff`
+`/api/admin/roles`
+`/api/admin/settings`
+`/api/admin/reports`
+
+For every endpoint:
+- Define request schema.
+- Validate input.
+- Check authentication.
+- Check permissions.
+- Apply business rules.
+- Return consistent responses.
+- Handle errors safely.
+
+Generate API documentation using OpenAPI/Swagger.
+
+---
+
+# 9. NOTIFICATION SYSTEM
+
+Implement a notification architecture for:
+- Order confirmation.
+- Order status changes.
+- Password reset.
+- Email verification.
+- Promotions.
+- Community interactions.
+- Admin alerts.
+- Low inventory.
+
+Support in-app notifications and email integration.
+
+SMS and WhatsApp notifications should be optional integrations, activated only with valid provider credentials.
+
+Do not claim notifications were sent if the provider integration is not configured.
+
+---
+
+# 10. ARABIC AND ENGLISH
+
+The entire platform must support:
+
+English:
+- LTR.
+
+Arabic:
+- RTL.
+
+Requirements:
+- Complete translation dictionaries.
+- Arabic admin dashboard.
+- Arabic customer website.
+- Correct layout direction.
+- Correct font loading.
+- Translated forms and validation messages.
+- Translated product and category content.
+- Translated emails where supported.
+- Language preference persistence.
+
+Use CSS logical properties and test every page in both directions.
+
+---
+
+# 11. SECURITY REQUIREMENTS
+
+Treat security as a core requirement.
+
+Implement:
+- Password hashing with a secure modern algorithm.
+- Secure session handling.
+- Server-side authorization.
+- Role and permission checks.
+- Request validation.
+- Rate limiting.
+- Secure HTTP headers.
+- Safe file upload validation.
+- Protection against SQL injection through safe ORM usage.
+- XSS protection.
+- CSRF protection where applicable.
+- Secure password reset tokens.
+- Audit logging.
+- Payment webhook verification.
+- Environment variable validation.
+- Least-privilege database access.
+
+Additional requirements:
+- Never store raw payment card information.
+- Never store plaintext passwords.
+- Never expose secret environment variables.
+- Never trust client-side order totals.
+- Protect admin routes and APIs independently.
+- Avoid leaking personal information in logs.
+- Include backup and recovery guidance.
+
+---
+
+# 12. PREMIUM UI/UX QUALITY
+
+The website must look and feel like a serious international restaurant brand.
+
+Design requirements:
+- Exceptional typography.
+- Beautiful food imagery.
+- Consistent spacing.
+- Premium cards.
+- Smooth transitions.
+- Thoughtful hover states.
+- High-quality responsive navigation.
+- Clear loading skeletons.
+- Elegant dialogs.
+- Useful empty states.
+- Error feedback.
+- Toast notifications.
+- Accessible controls.
+- Mobile-first layouts.
+
+Avoid:
+- Generic AI-generated website layouts.
+- Excessive gradients.
+- Too many decorative elements.
+- Childish gamification.
+- Fake dashboard statistics.
+- Broken buttons.
+- Placeholder links.
+- Repeated sections that add no value.
+
+Every interactive control must have a real action.
+
+---
+
+# 13. TESTING AND QUALITY ASSURANCE
+
+Create automated tests for:
+
+## Unit Tests
+- Price calculation.
+- Coupon validation.
+- Cart calculations.
+- Ingredient selection.
+- Permission checks.
+- Order state transitions.
+
+## Integration Tests
+- Authentication.
+- Product APIs.
+- Cart APIs.
+- Order creation.
+- Payment webhook verification.
+- Admin product management.
+- Staff permissions.
+
+## End-to-End Tests
+- Customer registration.
+- Login.
+- Menu browsing.
+- Burger customization.
+- Pizza customization.
+- Add to cart.
+- Checkout.
+- Order tracking.
+- Admin login.
+- Product creation.
+- Order management.
+- Language switching.
+
+Test Arabic RTL and English LTR.
+
+Test mobile, tablet, and desktop layouts.
+
+Do not declare the application production-ready while critical tests are failing.
+
+---
+
+# 14. PERFORMANCE AND SEO
+
+Implement:
+- Optimized images.
+- Lazy loading.
+- Appropriate caching.
+- Efficient database queries.
+- Pagination.
+- Code splitting.
+- 3D lazy loading.
+- Metadata for every important page.
+- Open Graph metadata.
+- Sitemap.
+- Robots configuration.
+- Structured data where appropriate.
+- Accessible semantic markup.
+
+Optimize Core Web Vitals and avoid loading heavy 3D assets on pages that do not need them.
+
+---
+
+# 15. DEPLOYMENT AND DELIVERY
+
+Prepare the complete project for deployment.
+
+Include:
+- `.env.example`
+- `README.md`
+- Docker configuration where appropriate.
+- Database migration instructions.
+- Seed instructions.
+- Build scripts.
+- Test scripts.
+- Deployment guide.
+- Backup and restore guide.
+- API documentation.
+- Admin user creation procedure.
+
+Do not commit real secrets.
+
+Provide a safe initial Super Admin setup using a secure one-time setup process or documented command. Never hardcode a default production password.
+
+---
+
+# 16. REQUIRED PROJECT STRUCTURE
+
+Create a clean and scalable structure similar to:
+
+```text
+bitecraft/
+├── apps/
+│   ├── web/
+│   └── api/
+├── packages/
+│   ├── shared/
+│   ├── validation/
+│   └── types/
+├── prisma/
+│   ├── schema.prisma
+│   ├── migrations/
+│   └── seed/
+├── docs/
+├── tests/
+├── docker/
+├── .env.example
+├── docker-compose.yml
+└── README.md
+```
+
+Adapt this structure if the chosen framework requires a different organization, but keep the architecture modular.
+
+---
+
+# 17. EXECUTION INSTRUCTIONS
+
+Follow this order:
+
+PHASE 1 — Inspect the existing project.
+- Inspect all current files.
+- Preserve the approved BiteCraft identity.
+- Identify existing working features.
+- Do not delete working code without a reason.
+- Create an implementation plan.
+
+PHASE 2 — Architecture and database.
+- Configure the project.
+- Design the schema.
+- Create migrations.
+- Create seed data.
+- Implement authentication and authorization.
+
+PHASE 3 — Customer website.
+- Build the design system.
+- Build all customer pages.
+- Connect the pages to real backend endpoints.
+- Implement cart and checkout.
+
+PHASE 4 — Customization.
+- Implement Burger Studio.
+- Implement Pizza Studio.
+- Connect ingredient configuration to the database.
+- Implement real price calculation on the server.
+
+PHASE 5 — Admin Dashboard.
+- Build every admin module described above.
+- Connect all modules to backend APIs.
+- Implement role-based permissions.
+- Add audit logs and reports.
+
+PHASE 6 — Community.
+- Implement publishing, likes, comments, saves, and recreation.
+- Add moderation tools.
+
+PHASE 7 — Bilingual and responsive experience.
+- Complete Arabic and English.
+- Verify RTL/LTR.
+- Optimize mobile and desktop.
+
+PHASE 8 — Testing and deployment.
+- Run migrations.
+- Run tests.
+- Fix errors.
+- Validate security.
+- Prepare deployment instructions.
+
+## CRITICAL RULES
+
+1. Do not only generate a plan. Build the actual application.
+2. Do not create a fake admin dashboard with static numbers.
+3. Do not create buttons that do nothing.
+4. Do not use hardcoded products as a replacement for database integration.
+5. Do not fake payment success.
+6. Do not claim that a feature works until it has been implemented and tested.
+7. Do not expose secrets or credentials.
+8. Do not bypass authorization checks.
+9. Do not sacrifice maintainability for visual effects.
+10. Keep the application fully responsive.
+11. Keep all customer-facing and admin interfaces bilingual.
+12. Use realistic seed data for development, clearly distinguished from real business data.
+13. If a third-party integration requires credentials, build its integration interface, document the required environment variables, and clearly mark it as unconfigured until valid credentials are supplied.
+14. If a feature depends on a missing 3D model or external service, implement the surrounding functionality and provide a clear fallback instead of pretending it is complete.
+
+## FINAL ACCEPTANCE CRITERIA
+
+The project is considered delivered only when:
+
+- Customer website works.
+- Admin dashboard works.
+- Backend APIs work.
+- PostgreSQL database works.
+- Authentication works.
+- Role-based permissions work.
+- Products and categories are database-driven.
+- Orders can be created and managed.
+- Cart calculations are correct.
+- Customization selections are persisted.
+- Admin can manage the menu and ingredients.
+- Admin can manage website content.
+- Staff permissions are enforced server-side.
+- Community features work.
+- Arabic and English work.
+- Responsive layouts work.
+- Critical tests pass.
+- Deployment documentation is complete.
+
+At the end, provide:
+1. A summary of implemented features.
+2. A list of completed and incomplete modules.
+3. Database setup instructions.
+4. Development run instructions.
+5. Admin access setup instructions.
+6. Required environment variables.
+7. Testing results.
+8. Deployment instructions.
+
+**Build BiteCraft as a real, scalable restaurant technology platform — not just a beautiful demo.**
